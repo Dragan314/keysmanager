@@ -1,0 +1,11 @@
+/vendor/
+/_referenz/
+/composer.phar
+/.claude/
+/data/users.json
+/data/users.csv
+.idea/
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
